@@ -1,0 +1,180 @@
+{
+  "private": true,
+  "retool": {
+    "app": {
+      "uuid": "e25b48ae-6fd1-11f1-9476-4fc6d3ab0e5c",
+      "name": null,
+      "resourceReferencesByFile": {
+        "/backend/sagra/clearOrders.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/createOrders.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteArticle.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteOrder.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteProduct.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteProgramDay.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteProgramEvent.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/deleteStand.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getArticles.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getConfig.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getDashboard.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getOrderHistory.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getOrders.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getProducts.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getProgramDays.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/getStands.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/saveArticle.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/saveProduct.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/saveProgramDay.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/saveProgramEvent.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/saveStand.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/searchOrder.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/setConfig.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/sagra/updateOrder.ts": [
+          {
+            "name": "b18a26bb-4b8f-4f31-a737-a7c077aff06b",
+            "displayName": "retool_db",
+            "type": "retoolDb"
+          }
+        ],
+        "/backend/user.d.ts": []
+      }
+    }
+  }
+}
